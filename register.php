@@ -123,7 +123,7 @@ if (isset($_POST['register'])) {
                             <p class="small">Periode: <?= date('d M Y', strtotime($tgl_buka)) ?> s/d <?= date('d M Y', strtotime($tgl_tutup)) ?></p>
                             <span class="badge bg-danger">Status: <?= $status_manual ?></span>
                         </div>
-                        <a href="index.php" class="btn btn-outline-secondary w-100 rounded-pill">Kembali ke Beranda</a>
+                        <a href="../index.php" class="btn btn-outline-secondary w-100 rounded-pill">Kembali ke Beranda</a>
                     </div>
                 <?php else: ?>
                     <form method="POST">
@@ -156,9 +156,17 @@ if (isset($_POST['register'])) {
                             <i class="ti ti-circle-check me-1"></i> Buat Akun Sekarang
                         </button>
                         
-                        <div class="text-center">
-                            <p class="small text-muted">Sudah punya akun? <a href="login.php" class="text-success fw-bold text-decoration-none">Login Sekarang</a></p>
-                        </div>
+                        <div class="text-center mb-2">
+                            <p class="small text-muted mb-1">Sudah punya akun? <a href="login.php" class="text-success fw-bold text-decoration-none">Login Sekarang</a></p>
+                        </div>  
+                            
+                       <div class="text-center">
+    <p class="small text-muted">atau <br>
+        <a href="/mualim/index.php" class="text-success fw-bold text-decoration-none">
+            <i class="ti ti-arrow-back-up me-1"></i>kembali ke Beranda Sekolah ?
+        </a>
+    </p>
+</div>
                     </form>
                 <?php endif; ?>
             </div>

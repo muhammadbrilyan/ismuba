@@ -146,7 +146,7 @@ if (isset($_POST['login'])) {
                     <div class="text-center">
                         <p class="small text-muted">Belum punya akun? <a href="register.php" class="text-success fw-bold text-decoration-none">Daftar di sini</a></p>
                         <hr>
-                        <a href="index.php" class="text-muted small text-decoration-none"><i class="ti ti-arrow-left"></i> Kembali ke Beranda</a>
+                        <a href="/mualim/index.php" class="text-muted small text-decoration-none"><i class="ti ti-arrow-left"></i> Kembali ke Beranda</a>
                     </div>
                 </form>
             </div>

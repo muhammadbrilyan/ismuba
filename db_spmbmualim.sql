@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Waktu pembuatan: 03 Jun 2026 pada 10.43
+-- Waktu pembuatan: 18 Jun 2026 pada 14.25
 -- Versi server: 10.4.32-MariaDB
 -- Versi PHP: 8.2.12
 
@@ -49,7 +49,19 @@ INSERT INTO `berkas` (`id`, `user_id`, `nama_file`, `tipe_berkas`, `path_url`, `
 (6, 104, 'BRK_104_1780209605.jpg', 'Pas Foto 3x4', NULL, 'Terverifikasi', NULL),
 (7, 104, 'BRK_104_1780209619.jpg', 'Ijazah', NULL, 'Terverifikasi', NULL),
 (8, 104, 'BRK_104_1780209627.jpg', 'KK', NULL, 'Terverifikasi', NULL),
-(9, 104, 'BRK_104_1780209639.jpg', 'Akte', NULL, 'Terverifikasi', NULL);
+(9, 104, 'BRK_104_1780209639.jpg', 'Akte', NULL, 'Terverifikasi', NULL),
+(10, 101, 'BRK_101_1780476857.jpg', 'Pas Foto 3x4', NULL, 'Terverifikasi', ''),
+(11, 101, 'BRK_101_1780476887.jpg', 'Ijazah', NULL, 'Terverifikasi', NULL),
+(13, 101, 'BRK_101_1780476915.jpg', 'Akte', NULL, 'Terverifikasi', NULL),
+(14, 101, 'BRK_101_1780476982.jpg', 'KK', NULL, 'Terverifikasi', NULL),
+(15, 8, 'BRK_8_1780479735.jpg', 'Pas Foto 3x4', NULL, 'Proses', NULL),
+(16, 8, 'BRK_8_1780479747.jpg', 'Ijazah', NULL, 'Proses', NULL),
+(17, 8, 'BRK_8_1780479759.jpg', 'KK', NULL, 'Proses', NULL),
+(18, 8, 'BRK_8_1780479770.jpg', 'Akte', NULL, 'Proses', NULL),
+(19, 105, 'BRK_105_1780479974.jpg', 'Pas Foto 3x4', NULL, 'Terverifikasi', NULL),
+(20, 105, 'BRK_105_1780479985.jpg', 'Ijazah', NULL, 'Terverifikasi', NULL),
+(21, 105, 'BRK_105_1780480000.jpg', 'KK', NULL, 'Terverifikasi', NULL),
+(22, 105, 'BRK_105_1780480016.jpg', 'Akte', NULL, 'Terverifikasi', NULL);
 
 -- --------------------------------------------------------
 
@@ -120,7 +132,10 @@ CREATE TABLE `pembayaran` (
 
 INSERT INTO `pembayaran` (`id`, `user_id`, `bukti_transfer`, `nominal`, `status_bayar`, `tgl_bayar`, `catatan_admin`) VALUES
 (3, 100, 'BYR_100_1780192469.jpeg', 350000, 'Lunas', '2026-05-31 08:54:29', 'Gambar tidak jelas'),
-(4, 104, 'BYR_104_1780209694.jpeg', 350000, 'Lunas', '2026-05-31 13:41:34', '');
+(4, 104, 'BYR_104_1780209694.jpeg', 350000, 'Lunas', '2026-05-31 13:41:34', ''),
+(6, 101, 'BYR_101_1780477687.jpeg', 350000, 'Tolak', '2026-06-03 16:08:07', ''),
+(7, 8, 'BYR_8_1780479784.jpg', 350000, 'Proses', '2026-06-03 16:43:04', NULL),
+(8, 105, 'BYR_105_1780480028.jpeg', 350000, 'Lunas', '2026-06-03 16:47:08', '');
 
 -- --------------------------------------------------------
 
@@ -159,11 +174,11 @@ CREATE TABLE `pendaftar` (
 
 INSERT INTO `pendaftar` (`id`, `user_id`, `no_pendaftaran`, `nama_lengkap`, `nisn`, `id_kelas`, `status_seleksi`, `nilai_ujian`, `tempat_lahir`, `tanggal_lahir`, `jenis_kelamin`, `alamat`, `asal_sekolah`, `npsn_sekolah`, `alamat_sekolah`, `status_verifikasi`, `nama_ayah`, `nama_ibu`, `no_hp_ortu`, `created_at`, `jadwal_ujian`, `lokasi_ujian`) VALUES
 (1, 100, 'REG-2026-1536', 'byan', '101099878293', NULL, 'Proses', 0.00, 'JOGJA', '2026-04-30', 'Laki-laki', 'JL. DANAU BATUR ', 'SDN MUHAMMADIYAH JOGJA', '82930481', 'jl. sawo', 'Terverifikasi', 'ABAS', 'NONI', '085175070570', '2026-05-30 17:12:18', NULL, NULL),
-(2, 101, 'REG-2026-3323', 'azqi', NULL, NULL, 'Proses', 0.00, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Proses', NULL, NULL, NULL, '2026-05-30 17:13:20', NULL, NULL),
+(2, 101, 'REG-2026-3323', 'azqi', '191919191919', NULL, 'Proses', 0.00, 'Canada', '2010-12-31', 'Perempuan', 'jl merdeka 5', 'SDN jakarta 5', '0303030303', 'jl jalan ke kampung inggris', 'Terverifikasi', 'daddy', 'mommy', '08718283782389', '2026-05-30 17:13:20', NULL, NULL),
 (3, 102, 'REG-2026-4032', 'AMIRANTI', NULL, NULL, 'Proses', 0.00, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Proses', NULL, NULL, NULL, '2026-05-30 17:13:51', NULL, NULL),
 (4, 103, 'REG-2026-4488', 'vina', NULL, NULL, 'Proses', 0.00, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Proses', NULL, NULL, NULL, '2026-05-30 17:14:17', NULL, NULL),
 (5, 104, 'REG-2026-2898', 'deby', '101099878293', NULL, 'Proses', 0.00, 'CENGKARENG', '2026-01-30', 'Perempuan', 'JL. MERDEKA RAYA NO,4 ', 'SDN CIBODAS', '', 'JL. AHMAD DAHLAN ', 'Terverifikasi', 'DIDI', 'NINI', '098765444567', '2026-05-30 17:14:36', NULL, NULL),
-(6, 105, 'REG-2026-5534', 'peri', NULL, NULL, 'Proses', 0.00, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Proses', NULL, NULL, NULL, '2026-05-30 17:15:01', NULL, NULL),
+(6, 105, 'REG-2026-5534', 'peri', '08008080080808', NULL, 'Proses', 0.00, 'bogor', '2026-06-03', 'Laki-laki', 'bogor jawa baorot', 'sdn bogor 5', '0384092', 'jl bogor', 'Terverifikasi', 'abi', 'umi', '0128340987', '2026-05-30 17:15:01', NULL, NULL),
 (7, 106, 'REG-2026-7190', 'best', NULL, NULL, 'Proses', 0.00, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Proses', NULL, NULL, NULL, '2026-05-30 17:15:18', NULL, NULL),
 (8, 107, 'REG-2026-6587', 'luqman', NULL, NULL, 'Proses', 0.00, NULL, NULL, NULL, NULL, NULL, NULL, NULL, 'Proses', NULL, NULL, NULL, '2026-05-30 17:23:18', NULL, NULL);
 
@@ -187,7 +202,9 @@ CREATE TABLE `penempatan_kelas` (
 
 INSERT INTO `penempatan_kelas` (`id_penempatan`, `user_id`, `nama_lengkap`, `nama_kelas`, `tanggal_update`) VALUES
 (1, 100, 'byan', '7.4', '2026-05-31 04:45:43'),
-(3, 104, 'deby', '7.1', '2026-05-31 07:01:56');
+(3, 104, 'deby', '7.1', '2026-05-31 07:01:56'),
+(4, 101, 'azqi', '7.1', '2026-06-03 09:55:15'),
+(6, 105, 'peri', '7.1', '2026-06-18 12:15:49');
 
 -- --------------------------------------------------------
 
@@ -222,7 +239,7 @@ CREATE TABLE `pengaturan` (
 --
 
 INSERT INTO `pengaturan` (`id`, `nama_sekolah`, `npsn`, `alamat_sekolah`, `email_sekolah`, `telp_sekolah`, `kepala_sekolah`, `no_rekening`, `nama_bank`, `atas_nama_rekening`, `tahun_ajaran`, `status_pendaftaran`, `kuota_siswa`, `tgl_buka`, `tgl_tutup`, `tgl_pengumuman`, `tgl_daftar_ulang_mulai`, `tgl_daftar_ulang_selesai`, `biaya_pendaftaran`) VALUES
-(1, NULL, NULL, NULL, NULL, NULL, NULL, '7123456789', 'BANK BSI', 'SMP Muhammadiyah 1 Cisauk', '2026/2027', 'Tutup', 300, '2026-05-27', '2027-03-31', NULL, NULL, NULL, 350000);
+(1, NULL, NULL, NULL, NULL, NULL, NULL, '9090909009', 'BANK BSI', 'SMP Muhammadiyah 1 Cisauk', '2026/2027', 'Buka', 300, '2026-05-27', '2027-03-31', NULL, NULL, NULL, 350000);
 
 -- --------------------------------------------------------
 
@@ -247,7 +264,8 @@ CREATE TABLE `pengumuman` (
 --
 
 INSERT INTO `pengumuman` (`id_pengumuman`, `judul`, `kategori`, `tanggal_publish`, `tanggal_expired`, `isi_pengumuman`, `tgl_posting`, `status`, `dilihat`) VALUES
-(1, 'SPMB GELOMBANG 2 SMP MUHAMMADIYAH 2026/2027 TELAH DI BUKAN', 'Penting', '2026-05-31', '2026-05-31', 'Assalamu\'alaikum', '2026-05-31 03:18:29', 'Aktif', 0);
+(1, 'SPMB GELOMBANG 2 SMP MUHAMMADIYAH 2026/2027 TELAH DI BUKAN', 'Penting', '2026-05-31', '2026-05-31', 'Assalamu\'alaikum', '2026-05-31 03:18:29', 'Aktif', 0),
+(2, 'LIBUR CUTI BERSAMAA IDUL ADHA', 'Penting', '2026-06-03', '2026-06-04', 'Assalamualaikum', '2026-06-03 10:03:00', 'Aktif', 0);
 
 -- --------------------------------------------------------
 
@@ -313,8 +331,10 @@ CREATE TABLE `ujian` (
 --
 
 INSERT INTO `ujian` (`id`, `user_id`, `no_peserta`, `jadwal_ujian`, `jam_ujian`, `lokasi_ujian`, `status_kehadiran`) VALUES
-(1, 100, 'ISMB-2026-100', '2026-06-30 10:30:00', NULL, 'HOTEL IBIS', 'Hadir'),
-(2, 104, 'ISMB-2026-104', NULL, NULL, NULL, 'Hadir');
+(1, 100, 'ISMB-2026-100', '2026-06-30 13:30:00', NULL, 'RUANG 506 LANTAI 5', 'Hadir'),
+(2, 104, 'ISMB-2026-104', '2026-06-30 13:30:00', NULL, 'RUANG 506 LANTAI 5', 'Hadir'),
+(3, 101, 'ISMB-2026-101', NULL, NULL, NULL, 'Hadir'),
+(4, 105, 'ISMB-2026-105', NULL, NULL, NULL, 'Hadir');
 
 -- --------------------------------------------------------
 
@@ -339,7 +359,9 @@ CREATE TABLE `ujian_seleksi` (
 
 INSERT INTO `ujian_seleksi` (`id_ujian`, `user_id`, `nilai_btq`, `nilai_literasi`, `nilai_wawancara_murid`, `nilai_wawancara_wali`, `catatan_seleksi`, `status_lulus`) VALUES
 (1, 100, 99, 99, 99, 99, '', 'Lulus'),
-(2, 104, 80, 90, 99, 100, 'REKOMENDASI KELAS 7.1', 'Lulus');
+(2, 104, 80, 90, 99, 100, 'REKOMENDASI KELAS 7.1', 'Lulus'),
+(3, 101, 20, 20, 20, 30, '', 'Tidak Lulus'),
+(4, 105, 100, 100, 100, 100, 'calon dokter', 'Lulus');
 
 -- --------------------------------------------------------
 
@@ -516,7 +538,7 @@ ALTER TABLE `users`
 -- AUTO_INCREMENT untuk tabel `berkas`
 --
 ALTER TABLE `berkas`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=23;
 
 --
 -- AUTO_INCREMENT untuk tabel `kelas`
@@ -540,7 +562,7 @@ ALTER TABLE `log_aktivitas`
 -- AUTO_INCREMENT untuk tabel `pembayaran`
 --
 ALTER TABLE `pembayaran`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
 -- AUTO_INCREMENT untuk tabel `pendaftar`
@@ -552,13 +574,13 @@ ALTER TABLE `pendaftar`
 -- AUTO_INCREMENT untuk tabel `penempatan_kelas`
 --
 ALTER TABLE `penempatan_kelas`
-  MODIFY `id_penempatan` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+  MODIFY `id_penempatan` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
 
 --
 -- AUTO_INCREMENT untuk tabel `pengumuman`
 --
 ALTER TABLE `pengumuman`
-  MODIFY `id_pengumuman` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id_pengumuman` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 
 --
 -- AUTO_INCREMENT untuk tabel `profiles`
@@ -576,13 +598,13 @@ ALTER TABLE `profil_sekolah`
 -- AUTO_INCREMENT untuk tabel `ujian`
 --
 ALTER TABLE `ujian`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
 -- AUTO_INCREMENT untuk tabel `ujian_seleksi`
 --
 ALTER TABLE `ujian_seleksi`
-  MODIFY `id_ujian` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id_ujian` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
 -- AUTO_INCREMENT untuk tabel `users`
